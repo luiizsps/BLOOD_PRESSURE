@@ -1,0 +1,15 @@
+# Ignore everything...
+*
+
+# ...but keep descending into directories
+!*/
+
+# ...and track only Python and Markdown files
+!.gitignore
+!*.py
+!*.md
+
+# Never track caches or virtual environments
+__pycache__/
+.venv/
+venv/
